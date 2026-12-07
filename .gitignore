@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# yerel anahtar ve çalışma dosyaları depoya girmesin
+anahtar
+*.anahtar
+.anahtar
+.isci/anahtar
+.env
+.env.*

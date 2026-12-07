@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Çırak · Canlı</title>
+<meta name="isci-belirtec" content="__OTURUM_BELIRTECI__">
+<style>
+@font-face { font-family: 'Nokta'; src: url('font/Doto.ttf'); font-weight: 100 900; }
+@font-face { font-family: 'Mono'; src: url('font/IBMPlexMono-Medium.ttf'); }
+@font-face { font-family: 'MonoB'; src: url('font/IBMPlexMono-Bold.ttf'); }
+:root { --sy: #d4ff3a; --tu: #ff9a3c; --bz: #9fe8ff; --kr: #e8eedc; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #040705; }
+body { font-family: 'Mono', monospace; color: var(--kr); position: relative; }
+#c { position: absolute; inset: 0; }
+#yazi { position: absolute; inset: 0; }
+.t { position: absolute; white-space: nowrap; line-height: 1; }
+.hud { font-family: 'Nokta'; font-weight: 900; letter-spacing: 3px; text-shadow: 0 0 4px currentColor, 0 0 14px currentColor; }
+.ek { font-family: 'MonoB'; font-size: 18px; letter-spacing: 3px; opacity: .9; }
+.gunluk { position: absolute; font-size: 17px; line-height: 1.35; white-space: pre; }
+.tarama { position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 2px, transparent 2px 4px), radial-gradient(ellipse at center, transparent 62%, rgba(0,0,0,.65) 100%); }
+.canli .blink { animation: yan 1s steps(1) infinite; }
+@keyframes yan { 50% { opacity: .25; } }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="yazi"></div>
+<div class="tarama"></div>
+
+<script src="vektor.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "kademeler": {
+    "bedava": [
+      "baidu/ernie-5.5-flash-preview:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "openrouter/free"
+    ],
+    "ucuz": "deepseek/deepseek-v4.1-flash-1017",
+    "guclu": "moonshotai/kimi-k3.1-pro"
+  },
+  "gunluk_tavan_usd": 0.5
+}

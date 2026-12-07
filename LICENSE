@@ -1,0 +1,29 @@
+Telif Hakkı (c) 2026 Selma Kocabıyık. Tüm hakları saklıdır.
+
+Bu depo, YouTube videosundaki çalışmayı göstermek ve öğretmek için herkese açık tutulmaktadır.
+
+İzin verilenler:
+- Kodu okumak, incelemek ve öğrenmek.
+- Aracı kendi bilgisayarında, kendi projelerine kurup kullanmak.
+
+İzin verilmeyenler (yazılı izin olmadan):
+- Kodu ya da bir bölümünü kopyalayıp başka bir yerde yayınlamak veya dağıtmak.
+- Kodu değiştirip türev çalışma olarak yayınlamak, üzerine ürün ya da hizmet kurmak.
+- Kodu satmak ya da ücretli bir ürünün parçası yapmak.
+
+GitHub'ın kullanım koşulları gereği depoyu GitHub içinde görüntülemek ve fork'lamak mümkündür;
+bu, yukarıdaki haklardan herhangi birini vermez.
+
+sablon/arayuz/font/ klasöründeki yazı tipleri bu kapsamın dışındadır. Kendi sahiplerine aittir ve
+SIL Open Font License 1.1 ile dağıtılır; lisans metinleri aynı klasördeki OFL-*.txt dosyalarındadır.
+
+İzin için: GitHub üzerinden @selmakcby ile iletişime geç.
+
+---
+
+Copyright (c) 2026 Selma Kocabıyık. All rights reserved.
+
+This repository is public for viewing and learning. You may read the code and install the tool into
+your own projects on your own machine. You may not copy, redistribute, modify and publish derivative
+works, or sell it without prior written permission. The fonts in sablon/arayuz/font/ are excluded:
+they belong to their respective owners and are distributed under the SIL Open Font License 1.1.

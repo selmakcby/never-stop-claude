@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Çırak · Atölye Kalesi · Canlı</title>
+<meta name="isci-belirtec" content="__OTURUM_BELIRTECI__">
+<style>
+@font-face { font-family: 'Govde'; src: url('font/Jersey15-Regular.ttf'); }
+@font-face { font-family: 'Sayi'; src: url('font/VT323-Regular.ttf'); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+body { font-synthesis: none; font-family: 'Govde', sans-serif; color: #fcfcfc; position: relative; }
+#c { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; image-rendering: pixelated; }
+#yazi { position: absolute; inset: 0; }
+.t { position: absolute; white-space: nowrap; line-height: 1; letter-spacing: 2px; }
+.m { font-family: 'Sayi'; letter-spacing: 0; }
+.kisa { overflow: hidden; text-overflow: ellipsis; }
+.plaka { position: absolute; text-align: center; white-space: nowrap; line-height: 1; letter-spacing: 2px; overflow: hidden; text-overflow: ellipsis; }
+/* ---- etkileşim paneli (soldan açılır; sağ orta kamera kutusuna değmez) ---- */
+#panel { position: absolute; left: 0; top: 174px; width: 616px; bottom: 0; z-index: 5; overflow: hidden;
+  background: #140a04; border-right: 6px solid #fca044; outline: 2px solid #881400; outline-offset: -10px;
+  padding: 20px 26px 20px 24px; font-family: 'Govde', sans-serif; color: #f0e0c0; letter-spacing: 1px; }
+#panel[hidden] { display: none; }
+.p-bas { display: flex; justify-content: space-between; align-items: baseline; font-size: 50px; letter-spacing: 2px; line-height: 1; margin-bottom: 6px; }
+.p-esc { font-size: 28px; color: #a89878; letter-spacing: 1px; }
+.p-bolum { font-size: 30px; color: #fca044; letter-spacing: 3px; line-height: 1; margin: 16px 0 8px; padding-bottom: 5px; border-bottom: 2px solid #881400; }
+.p-model, .p-canli, .p-dosya, .p-giris, .p-saat { font-family: 'Sayi', monospace; letter-spacing: 0; }
+.p-model { font-size: 42px; line-height: 1.05; color: #fcfcfc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.p-satir { font-size: 37px; line-height: 1.15; color: #fcfcfc; }
+.p-bos { font-size: 34px; color: #a89878; }
+.p-yazi { display: block; width: 100%; font-family: 'Govde', sans-serif; font-size: 36px; line-height: 1.12; letter-spacing: 1px; background: #000; color: #fcfcfc;
+  border: 3px solid #c84c0c; padding: 8px 10px; resize: none; outline: none; caret-color: #fca044; }
+.p-yazi:focus, .p-giris:focus { border-color: #fca044; }
+.p-yazi:disabled { color: #bcbcbc; }
+.p-sira { display: flex; gap: 16px; align-items: center; margin-top: 10px; }
+.p-dugme { flex: none; font-family: 'Govde', sans-serif; font-size: 36px; letter-spacing: 2px; color: #1c0c04; background: #fca044; border: 0; border-bottom: 5px solid #881400; padding: 6px 18px 2px; cursor: pointer; }
+.p-dugme:disabled { background: #6c6c6c; border-bottom-color: #2c2c2c; cursor: default; }
+.p-canli { flex: 1; font-size: 42px; line-height: 1; color: #fff6c8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.p-canli.kirmizi, .p-hata { color: #ff5a4f; }
+.p-canli.yesil { color: #58d854; }
+.p-kart { font-size: 34px; line-height: 1.12; color: #e8d8c0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 2px; }
+.p-kart b { color: #fca044; font-weight: normal; }
+.p-kart.tek { -webkit-line-clamp: 1; }
+.p-dosya { display: flex; justify-content: space-between; font-size: 42px; line-height: 1.05; color: #fcfcfc; }
+.p-dosya span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.p-dosya span:last-child { flex: none; margin-left: 14px; color: #3cbcfc; }
+.p-adim { display: flex; gap: 14px; align-items: baseline; font-size: 34px; line-height: 1.15; margin-bottom: 8px; }
+.p-saat { flex: none; font-size: 38px; color: #a89878; }
+.p-adim .ad { flex: none; color: #fff6c8; }
+.p-adim .ek { min-width: 0; overflow-wrap: anywhere; color: #bcbcbc; }
+.p-giris { font-size: 50px; width: 190px; background: #000; color: #fcfcfc; border: 3px solid #c84c0c; padding: 0 10px; outline: none; }
+.p-hata { font-size: 30px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="320" height="180"></canvas>
+<div id="yazi"></div>
+<div id="panel" hidden></div>
+<script src="kale.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>
