@@ -1,8 +1,34 @@
 # Never Stop Claude
 
-Claude Code usta, OpenRouter'daki bedava ve ucuz modeller çırak.
+**Claude Code usta, OpenRouter'daki bedava ve ucuz modeller çırak.**
 
-Siz yine yalnızca Claude ile konuşursunuz. Claude planı yapar, uzun kodu çırağa yazdırır, gelen kodu okuyup test eder. Böylece Claude kullanım hakkınız uzun çıktılara harcanmaz.
+![Kale arayüzü: usta Claude balkonda, ucuz çırak kod yazıyor](docs/kapak.png)
+
+Siz yine yalnızca Claude ile konuşursunuz. Claude planı yapar, uzun kodu çırağa yazdırır, gelen kodu okuyup test eder. Böylece Claude kullanım hakkınız uzun çıktılara harcanmaz. Limitiniz yine de dolarsa tek komutla aynı projede başka bir modelle devam edersiniz.
+
+## Çalışırken
+
+Odaya tıklayın, görevi yazın, "İşi ver" deyin. Çırak yazar, usta denetler, harcama üstte görünür.
+
+![Arayüz çalışırken: panelden iş veriliyor, çırak yazıyor, usta denetliyor](docs/demo.gif)
+
+Kayıt gerçek bir koşudan: ucuz çırak 179 satırı 24 saniyede yazdı, 0,0038 dolar tuttu.
+
+## Nasıl çalışır
+
+```mermaid
+flowchart LR
+    S[Siz] -->|istek| U[Usta: Claude Code]
+    U -->|görev kartı| C[Çırak: bedava ya da ucuz model]
+    C -->|kod| P[(Proje klasörü)]
+    U -->|okur, test eder| P
+    U -->|sonuç| S
+```
+
+1. **Plan.** Claude işi parçalara böler.
+2. **Görev kartı.** Her parça için dört satırlık bir kart yazar: amaç, girdi, çıktı, yapma.
+3. **Çırak yazar.** Kart önce bedava modele gider; beceremezse ucuza, o da beceremezse güçlüye.
+4. **Usta denetler.** Claude gelen dosyaları okur, testleri çalıştırır, gerekeni düzeltir.
 
 ## Ne ölçtüm
 
@@ -45,6 +71,18 @@ Kurulum projenize şunları ekler: `.isci/` klasörü (araç, ayar, arayüz), `.
 | `python3 .isci/isci.py durum` | Harcamayı ve kalan bedava isteği gösterir |
 | `python3 .isci/isci.py arayuz` | Canlı arayüzü açar: kimin ne yaptığını görür, odaya tıklayıp panelden iş verirsiniz |
 | `python3 .isci/isci.py devral` | Claude limitiniz dolduğunda aynı projede ustayı başka bir modele devreder |
+
+### Arayüz
+
+`python3 .isci/isci.py arayuz` komutu tarayıcıda yerel bir sayfa açar (yalnız kendi bilgisayarınızdan erişilir).
+
+| Ayarlar: tavan ve modeller | Usta: adım günlüğü |
+|---|---|
+| ![Ayarlar paneli](docs/ayarlar.png) | ![Usta paneli ve adım günlüğü](docs/usta-gunlugu.png) |
+
+İkinci bir görünüm de var: aynı adreste `/vektor.html`.
+
+![Vektör görünümü](docs/vektor.png)
 
 Projenizi çırağa tanıtmak için `.isci/ORTAM.md` dosyasını doldurun ya da Claude'a "ORTAM.md'yi doldur" deyin.
 
