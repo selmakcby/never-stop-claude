@@ -80,10 +80,6 @@ Kurulum projenize şunları ekler: `.isci/` klasörü (araç, ayar, arayüz), `.
 |---|---|
 | ![Ayarlar paneli](docs/ayarlar.png) | ![Usta paneli ve adım günlüğü](docs/usta-gunlugu.png) |
 
-İkinci bir görünüm de var: aynı adreste `/vektor.html`.
-
-![Vektör görünümü](docs/vektor.png)
-
 Projenizi çırağa tanıtmak için `.isci/ORTAM.md` dosyasını doldurun ya da Claude'a "ORTAM.md'yi doldur" deyin.
 
 ## Kademeler

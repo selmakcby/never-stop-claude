@@ -150,7 +150,7 @@ class SayfaTesti(unittest.TestCase):
     def test_sayfalarda_satir_ici_script_yok(self):
         """Bulgu 5: CSP 'unsafe-inline' olmadan çalışsın diye."""
         import re
-        for ad in ("index.html", "vektor.html"):
+        for ad in ("index.html",):
             sayfa = (DEPO / "sablon/arayuz" / ad).read_text()
             for etiket in re.findall(r"<script[^>]*>", sayfa):
                 self.assertIn("src=", etiket, ad)
